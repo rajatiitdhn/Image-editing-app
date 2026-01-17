@@ -15,6 +15,8 @@ export const metadata = {
   description: "AI Image Editor",
 };
 
+export const dynamic = "force-dynamic";
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
